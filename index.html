@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Fat Loss Diet Creator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Fat Loss Diet Creator</h1>
+            <p>Generate your personalized Kerala-style diet plan in seconds.</p>
+        </header>
+
+        <main>
+            <section id="input-section" class="glass-card">
+                <h2>Your Details</h2>
+                <form id="diet-form">
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" required min="10" max="100" placeholder="Years">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="weight">Weight (kg)</label>
+                        <input type="number" id="weight" required min="30" max="300" placeholder="Kg">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" required min="100" max="250" placeholder="Cm">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" required>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="activity">Activity Level</label>
+                        <select id="activity" required>
+                            <option value="1.2">Sedentary (Little/no exercise)</option>
+                            <option value="1.375">Lightly Active (1-3 days/week)</option>
+                            <option value="1.55">Moderately Active (3-5 days/week)</option>
+                            <option value="1.725">Very Active (6-7 days/week)</option>
+                            <option value="1.9">Super Active (Physical job/training)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="goal">Goal Speed</label>
+                        <select id="goal" required>
+                            <option value="0.5">Slow & Steady (0.25 kg/week)</option>
+                            <option value="1.0">Standard (0.5 kg/week)</option>
+                            <option value="1.5">Aggressive (0.75 kg/week)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="preference">Food Preference</label>
+                        <select id="preference" required>
+                            <option value="non-veg">Non-Vegetarian</option>
+                            <option value="veg">Vegetarian</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary">Generate My Plan</button>
+                </form>
+            </section>
+
+            <section id="result-section" class="hidden">
+                <div class="summary-cards">
+                    <div class="glass-card summary-item">
+                        <h3>Daily Calories</h3>
+                        <p id="calorie-result">--</p>
+                        <span>kcal/day</span>
+                    </div>
+                    <div class="glass-card summary-item">
+                        <h3>Water Intake</h3>
+                        <p id="water-result">--</p>
+                        <span>Liters/day</span>
+                    </div>
+                    <div class="glass-card summary-item">
+                        <h3>Target Weight Loss</h3>
+                        <p id="weight-loss-result">--</p>
+                        <span>kg/week</span>
+                    </div>
+                </div>
+
+                <div class="glass-card diet-plan-container">
+                    <div class="plan-header">
+                        <h2>Your 7-Day Kerala Diet Plan</h2>
+                        <button id="regenerate-btn" class="btn-secondary">Regenerate Plan</button>
+                    </div>
+                    <div id="plan-display">
+                        <!-- Diet plan content will be injected here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Generated plans are estimates. Consult a doctor before starting any strict diet.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
